@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AnimeHub - decouvrez les meilleurs animes">
+  <title>AnimeHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#" aria-label="Accueil AnimeHub">
+      <span class="brand-mark">A</span>
+      <span>ANIME<span>HUB</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a class="active" href="#accueil">Accueil</a>
+      <a href="#catalogue">Catalogue</a>
+      <a href="#tendances">Tendances</a>
+    </nav>
+    <button class="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-art" aria-hidden="true">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <img src="https://images.unsplash.com/photo-1614583224978-f05ce51ef5fa?auto=format&fit=crop&w=1000&q=85" alt="">
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> NOUVEAU CETTE SAISON</p>
+        <h1>Votre prochain<br><strong>univers prefere.</strong></h1>
+        <p class="hero-description">Des histoires qui vous transportent, des personnages que vous n'oubliez pas.</p>
+        <a class="primary-button" href="#catalogue">
+          Explorer les animes
+          <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+      <div class="hero-index">01 <span>/ 04</span></div>
+    </section>
+
+    <section class="catalogue" id="catalogue">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span></span> SELECTION DU MOMENT</p>
+          <h2>Les animes a decouvrir</h2>
+        </div>
+        <label class="search" aria-label="Rechercher un anime">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"></circle><path d="m16 16 4 4"></path></svg>
+          <input id="search-input" type="search" placeholder="Rechercher">
+        </label>
+      </div>
+
+      <div class="filters" aria-label="Filtres">
+        <button class="filter active" type="button" data-filter="all">Tous</button>
+        <button class="filter" type="button" data-filter="action">Action</button>
+        <button class="filter" type="button" data-filter="fantasy">Fantaisie</button>
+        <button class="filter" type="button" data-filter="slice">Tranche de vie</button>
+      </div>
+
+      <div class="anime-grid" id="anime-grid">
+        <article class="anime-card" data-category="action fantasy" data-title="Solo Leveling">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1607604276583-eef5d65cfeb7?auto=format&fit=crop&w=800&q=85" alt="Solo Leveling">
+            <span class="badge">TOP 1</span>
+            <button class="favorite" type="button" aria-label="Ajouter Solo Leveling aux favoris">♡</button>
+          </div>
+          <div class="card-body">
+            <p>Action · Fantaisie</p>
+            <h3>Solo Leveling</h3>
+            <div class="card-meta"><span>★ 9.2</span><span>2024</span></div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-category="action" data-title="Jujutsu Kaisen">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1618375531345-9c3fd4b6161f?auto=format&fit=crop&w=800&q=85" alt="Jujutsu Kaisen">
+            <span class="badge">NOUVEAU</span>
+            <button class="favorite" type="button" aria-label="Ajouter Jujutsu Kaisen aux favoris">♡</button>
+          </div>
+          <div class="card-body">
+            <p>Action · Surnaturel</p>
+            <h3>Jujutsu Kaisen</h3>
+            <div class="card-meta"><span>★ 8.9</span><span>2023</span></div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-category="slice" data-title="Frieren">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=800&q=85" alt="Frieren">
+            <span class="badge">TOP 3</span>
+            <button class="favorite" type="button" aria-label="Ajouter Frieren aux favoris">♡</button>
+          </div>
+          <div class="card-body">
+            <p>Aventure · Fantaisie</p>
+            <h3>Frieren</h3>
+            <div class="card-meta"><span>★ 9.3</span><span>2023</span></div>
+          </div>
+        </article>
+
+        <article class="anime-card" data-category="action fantasy" data-title="Demon Slayer">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=800&q=85" alt="Demon Slayer">
+            <span class="badge">POPULAIRE</span>
+            <button class="favorite" type="button" aria-label="Ajouter Demon Slayer aux favoris">♡</button>
+          </div>
+          <div class="card-body">
+            <p>Action · Historique</p>
+            <h3>Demon Slayer</h3>
+            <div class="card-meta"><span>★ 8.7</span><span>2019</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>Aucun anime ne correspond a votre recherche.</p>
+    </section>
+
+    <section class="tendances" id="tendances">
+      <p class="eyebrow"><span></span> CE QUI MONTE</p>
+      <h2>Les tendances de la semaine</h2>
+      <div class="trend-list">
+        <article><span>01</span><img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=300&q=80" alt=""><div><p>Action</p><h3>Demon Slayer</h3></div><strong>+12%</strong></article>
+        <article><span>02</span><img src="https://images.unsplash.com/photo-1618375531345-9c3fd4b6161f?auto=format&fit=crop&w=300&q=80" alt=""><div><p>Surnaturel</p><h3>Jujutsu Kaisen</h3></div><strong>+8%</strong></article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
